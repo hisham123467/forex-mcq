@@ -1,0 +1,8 @@
+{
+  "appId": "com.citycrime.mobile",
+  "appName": "City Crime",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
